@@ -1,0 +1,66 @@
+*{
+        box-sizing: border-box;
+        margin:0;
+}
+
+.calculator{  
+    background-color: rgb(240, 240, 240);
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    border: solid 1px black;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    border-radius: 4px;
+    margin-top: 60px;
+}                                                      
+
+#natija{
+    width:100%;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    border-radius: 6px;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    margin-top: 20px;
+}
+
+button{
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3 ease;  
+    &:hover{
+        background-color: #ddd;
+    }
+}
+
+.c{
+    background-color: rgb(240, 52, 52);
+    color: white;
+}
+
+.raqam, .nuqta{
+    background-color: #fff;
+    color: #333;
+}
+
+.teng{
+    background-color: green;
+    grid-row: span 3;
+    color: white;
+}
+
+.operator{
+    background-color:  rgb(38,38,242);
+color: white;
+
+}
